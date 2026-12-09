@@ -1,0 +1,13 @@
+{
+  "name": "ALEXE-SKILLS",
+  "owner": {
+    "name": "ALEXE"
+  },
+  "plugins": [
+    {
+      "name": "archive-keeper",
+      "source": "./",
+      "description": "文件归档助手。当用户要求整理、归类散落文件，或提到“归档”“整理文件夹”时使用。按项目与年月自动创建目录结构并移动文件，输出归档清单。"
+    }
+  ]
+}
